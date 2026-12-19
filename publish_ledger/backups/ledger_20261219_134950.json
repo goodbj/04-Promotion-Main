@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "158704362d70_抖音",
+      "sha256": "158704362d704c7aea8575daf277e794622dafae96a0998e6079a0c91ac49f13",
+      "file": "E:\\AI\\orca_workspaces\\99_PromoVideo\\cowboy_9x9\\03_final\\乘法格斗王_宣传片_竖版9x16_完整.mp4",
+      "filename": "乘法格斗王_宣传片_竖版9x16_完整.mp4",
+      "platform": "抖音",
+      "title": "陪娃玩枪战小游戏背乘法口诀",
+      "url": null,
+      "note": "完整竖版，2026-12-18 发布；旧裁切版已删",
+      "published_at": "2026-12-18T04:11:22+08:00",
+      "created_at": "2026-12-18T04:11:22+08:00",
+      "updated_at": "2026-12-18T04:11:59+08:00"
+    },
+    {
+      "id": "158704362d70_小红书",
+      "sha256": "158704362d704c7aea8575daf277e794622dafae96a0998e6079a0c91ac49f13",
+      "file": "E:\\AI\\orca_workspaces\\99_PromoVideo\\cowboy_9x9\\03_final\\vertical.mp4",
+      "filename": "vertical.mp4",
+      "platform": "小红书",
+      "title": "陪娃玩枪战小游戏背乘法口诀",
+      "url": null,
+      "note": "查号台，完整竖版，老泡儿2026-12-18手动发布",
+      "published_at": "2026-12-18T04:11:22+08:00",
+      "created_at": "2026-12-18T04:11:22+08:00"
+    }
+  ],
+  "updated_at": "2026-12-18T04:23:04+08:00"
+}
